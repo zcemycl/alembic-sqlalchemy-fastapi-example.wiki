@@ -1,0 +1,1 @@
++ [OpenAPI Generator](https://github.com/zcemycl/alembic-sqlalchemy-fastapi-example/wiki/Openapi-generator)
